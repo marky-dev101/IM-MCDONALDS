@@ -1,0 +1,20 @@
+/* Mobile improvements */
+@media (max-width: 640px) {
+  .bg-white {
+    padding: 16px !important;
+    border-radius: 12px !important;
+  }
+
+  h2 {
+    font-size: 18px;
+  }
+
+  input {
+    font-size: 14px;
+  }
+
+  button {
+    font-size: 14px;
+    padding: 10px !important;
+  }
+}
